@@ -35,7 +35,7 @@ The **ByteBrew Cafe Management System** serves as a comprehensive Point of Sale 
 The system implements Role-Based Access Control (RBAC):
 
 - **Manager** — Full access to all modules, including User Management, Sales Reports, and Inventory/Menu configuration.
-- **Cashier** — Restricted access focused on operational tasks such as creating New Orders and viewing Order History.
+- **Cashier** — Restricted access, limited to creating New Orders. All other modules, including Order History, are available to Managers only.
 
 ### Module Map
 
